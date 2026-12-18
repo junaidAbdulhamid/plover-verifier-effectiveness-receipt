@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "invoice_currency": {"usd_code": "PASS", "blank_currency": "FAIL"},
+    "shipping_date_format": {"iso_date": "PASS", "month_text": "FAIL"},
+    "price_decimal_places": {"two_places": "PASS", "three_places": "FAIL"},
+    "quantity_integer": {"whole_number": "PASS", "decimal_quantity": "FAIL"},
+    "warehouse_label": {"known_label": "PASS", "blank_label": "FAIL"}
+  },
+  "observed": {
+    "invoice_currency": {"usd_code": "PASS", "blank_currency": "FAIL"},
+    "shipping_date_format": {"iso_date": "PASS", "month_text": "PASS"},
+    "price_decimal_places": {"two_places": "FAIL", "three_places": "FAIL"},
+    "quantity_integer": {"whole_number": "PASS", "obsolete_fraction_case": "FAIL"},
+    "warehouse_label": {}
+  }
+}
